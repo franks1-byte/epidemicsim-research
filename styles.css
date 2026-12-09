@@ -1,0 +1,24 @@
+:root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #040814; color: #e2e8f0; padding: 18px; }
+.shell { max-width: 1320px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.card { background: #0b1120; border: 1px solid #1e293b; border-radius: 12px; padding: 14px 16px; }
+.top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.eyebrow { font-size: 0.68rem; letter-spacing: 0.14em; color: #38bdf8; font-weight: 800; }
+h1 { margin: 2px 0 0; font-size: 1.25rem; }
+h2 { margin: 0 0 10px; font-size: 0.95rem; }
+.controls, .btn-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+select { background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 7px 10px; }
+.primary-btn { background: #38bdf8; color: #04111d; border: none; border-radius: 8px; padding: 8px 13px; font-weight: 800; cursor: pointer; }
+.danger-btn { background: #f43f5e; color: #fff; border: none; border-radius: 8px; padding: 8px 13px; font-weight: 700; cursor: pointer; }
+.ghost-btn { background: #0f172a; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 8px 12px; cursor: pointer; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.muted { font-size: 0.8rem; color: #94a3b8; }
+.kpi { font-size: 1.35rem; font-weight: 800; color: #38bdf8; margin-top: 4px; }
+.kpi.warn { color: #f43f5e; }
+.grid { display: grid; grid-template-columns: 1.45fr 1fr; gap: 14px; }
+#net-canvas { width: 100%; height: auto; background: #050914; border: 1px solid #1e293b; border-radius: 10px; cursor: pointer; }
+.side { display: flex; flex-direction: column; gap: 14px; }
+.toggles { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; font-size: 0.84rem; }
+#curve-svg { width: 100%; height: 180px; background: #050914; border: 1px solid #1e293b; border-radius: 8px; }
+@media (max-width: 960px) { .grid, .kpis { grid-template-columns: 1fr; } }
